@@ -67,5 +67,11 @@
 ### 12. Which is the preferred way to validate request data in a Spring Boot application ?
 * A. Use JavaScript validation in the frontend only
 * B. Validate data manually in the service layer
-* C. **Use @Valid annotation with validation constraints in the request model**
+* **C. Use @Valid annotation with validation constraints in the request model**
 * D. Use regular expressions directly in the controller
+
+### 13. What is the result of calling Optional.ofNullable(null).orElseGet(() -> "Default") ?
+* A. It returns null
+* **B. It returns the string "Default"**
+* C. It returns an empty Optional
+* D. It throws a NullPointerException
