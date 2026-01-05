@@ -81,3 +81,9 @@
 * B. ArrayList
 * **C. Collection**
 * D. Iterable
+
+### 15. What happens if a programmer does not catch a RuntimeException ?
+* A. The JVM will ignore it and continue
+* B. The program will automatically restart the try block
+* **C. The program will terminate and display a stack trace**
+* D. The code will not compile
