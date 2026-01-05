@@ -57,3 +57,9 @@
 * B. The return value from the try block is used, and the finally block is ignored
 * C. A compile-time error occurs due to unreachable code
 * **D. The return value from the finally block overrides the return value from the try block**
+
+### 11. In Java Exception Handling, what is the 'try-with-resources' requirement for a resource to be managed automatically ?
+* A. The resource must be a subclass of java.io.InputStream
+* B. The resource must be declared as final or effectively final
+* C. The class must override the finalize() method
+* **D. The class must implement the java.lang.AutoCloseable interface**
