@@ -45,3 +45,9 @@
 * B. Zipkin
 * **C. SLF4J / Logback**
 * D. JConsole
+
+### 9. What is the main difference between a 'Checked Exception' and an 'Unchecked Exception' in Java ?
+* A. Checked exceptions are checked at runtime, while unchecked are checked at compile time
+* B. Checked exceptions only occur in I/O operations
+* **C. Checked exceptions must be either caught or declared in the throws clause**
+* D. Unchecked exceptions cannot be caught using a try-catch block
