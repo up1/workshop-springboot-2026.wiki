@@ -113,8 +113,8 @@
 * C. Methods return null immediately if an item is not found
 * D. The collection crashes if you add too many items
 
-### 20. What is the 'Fail-Fast' principle in Java Collections ?
-* A. 
-* B. 
-* C. 
-* D. 
+### 20. Which design pattern is best for creating an object that should only have one instance throughout the application ?
+* A. Observer Pattern
+* B. Decorator Pattern
+* C. Factory Pattern
+* **D. Singleton Pattern**
