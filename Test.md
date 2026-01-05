@@ -93,3 +93,9 @@
 * B. Letting the Garbage Collector handle it
 * **C. Using the Try-with-Resources statement**
 * D. Calling System.gc() after the method ends
+
+### 17. Which tool is commonly used in Java for dependency management and build automation ?
+* A. Git
+* B. Docker 
+* C. npm
+* **D. Maven**
