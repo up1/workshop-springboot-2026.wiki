@@ -87,3 +87,9 @@
 * B. The program will automatically restart the try block
 * **C. The program will terminate and display a stack trace**
 * D. The code will not compile
+
+### 16. What is the preferred way to handle resource closing (like Database connections) since Java 7 ?
+* A. Closing them manually in the 'finally' block
+* B. Letting the Garbage Collector handle it
+* **C. Using the Try-with-Resources statement**
+* D. Calling System.gc() after the method ends
