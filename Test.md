@@ -75,3 +75,9 @@
 * **B. It returns the string "Default"**
 * C. It returns an empty Optional
 * D. It throws a NullPointerException
+
+### 14. Which of these interfaces is the root of the Java Collection Framework hierarchy (excluding Map) ?
+* A. List
+* B. ArrayList
+* **C. Collection**
+* D. Iterable
