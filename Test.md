@@ -51,3 +51,9 @@
 * B. Checked exceptions only occur in I/O operations
 * **C. Checked exceptions must be either caught or declared in the throws clause**
 * D. Unchecked exceptions cannot be caught using a try-catch block
+
+### 10. What happens if a 'finally' block and a 'try' block both contain a 'return' statement ?
+* A. The method throws a RuntimeException at the point of the second return
+* B. The return value from the try block is used, and the finally block is ignored
+* C. A compile-time error occurs due to unreachable code
+* **D. The return value from the finally block overrides the return value from the try block**
