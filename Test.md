@@ -99,3 +99,9 @@
 * B. Docker 
 * C. npm
 * **D. Maven**
+
+### 18. When should you use a 'checked' exception versus an 'unchecked' exception?
+* A. Checked for everything to be safe
+* B. It doesn't matter, they are the same at runtime
+* C. Unchecked for everything
+* **D. Checked for recoverable conditions; Unchecked for programming errors**
