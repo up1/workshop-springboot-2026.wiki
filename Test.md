@@ -63,3 +63,9 @@
 * B. The resource must be declared as final or effectively final
 * C. The class must override the finalize() method
 * **D. The class must implement the java.lang.AutoCloseable interface**
+
+### 12. Which is the preferred way to validate request data in a Spring Boot application ?
+* A. Use JavaScript validation in the frontend only
+* B. Validate data manually in the service layer
+* C. **Use @Valid annotation with validation constraints in the request model**
+* D. Use regular expressions directly in the controller
